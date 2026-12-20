@@ -316,7 +316,7 @@ An empty description means unknown.
 |301|Chapter 4, got the Earth Key from Astotheles at Bandit Hideout (after all cutscenes)|
 |302|Chapter 4, got the Heaven Key from Hawk at Lost Sands|
 |303|Chapter 4, got the Sand Castle Key|
-|304|Used the Power Gen on the giant door in Snakemouth Den|
+|304|The Leif's Request description page about the Peculiar Gem is available. NOTE: The game incorrectly sets this to true on the same event that sets 348 (starting Chapter 5) to true|
 |305|Got the Heart Berry at the Whacka Farms by getting 25+ points at Whack-A-Worm|
 |306|Examined the mural on the second floor of Ancient Castle for the first time|
 |307|Took the Dropped My Hat! Quest|
@@ -360,7 +360,7 @@ An empty description means unknown.
 |345|End of Chapter 4 (after all the cutscenes)|
 |346|Chapter 6, got the Flame Brooch from Queen Vanessa II at Rubber Prison (after all the cutscenes)|
 |347|Start of Chapter 6 (after all the cutscenes)|
-|348|Start of Chapter 5 (same as 304???)|
+|348|Start of Chapter 5|
 |349|Currently using the Ant Storage Service (used in the multi select logic)|
 |350|Chapter 6, dropped off Queen Elizant II at the Bugaria Outskirts (after all the cutscenes)|
 |351|Talked to the person in front of the Termacade for the first time|
@@ -662,7 +662,7 @@ An empty description means unknown.
 |647|Won the Spy Cards tournament for the first time, set when all cutscenes are done|
 |648|Won the Spy Cards tournament for the first time, set when the final match is won|
 |649|Gave a berry to the homeless person at Termite Capitol|
-|650|Talked to Neolith after the start of Chapter 5|
+|650|Talked to Neolith about the Peculiar Gem after the start of Chapter 5|
 |651|Got the mushroom in the first room of Snakemouth Den|
 |652|It is now possible to quick travel to Snakemouth Den from the mines|
 |653|Got the Dark Cherries in a dig spot at the Mystery Island|
